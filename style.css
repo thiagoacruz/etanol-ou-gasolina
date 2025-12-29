@@ -1,0 +1,136 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  padding: 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+h2 {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  max-width: 400px;
+}
+
+button:hover {
+  background: #218838;
+}
+
+button.salvar {
+  background: #6c757d;
+  margin-top: 20px;
+}
+
+button.salvar:hover {
+  background: #5a6268;
+}
+
+.resultado {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 18px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+.resultado .card {
+  box-shadow: none;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+}
+
+.resultado .decisao {
+  font-size: 1.1em;
+  font-weight: bold;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #ccc;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.info-item {
+  background: rgba(0, 0, 0, 0.03);
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+.verde { background: #d4edda; color: #155724; border-color: #c3e6cb; }
+.amarelo { background: #fff3cd; color: #856404; border-color: #ffeeba; }
+.cinza { background: #e9ecef; color: #495057; border-color: #dae0e5; }
+
+.consumo-group {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.consumo-group h3 {
+  color: #007bff;
+  font-size: 1em;
+  margin-bottom: 5px;
+}
